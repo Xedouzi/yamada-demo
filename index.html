@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yamada &amp; Thomazello Sociedade de Advogados — Cravinhos, SP</title>
+<meta name="description" content="Advocacia civil, empresarial e tributária em Cravinhos, SP. Atendimento direto com os sócios.">
+<!-- DEMO: remover a linha abaixo quando publicar no dominio definitivo do cliente -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Yamada & Thomazello Sociedade de Advogados",
+  "telephone": "+55-16-99792-0054",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Prudente de Moraes, 115",
+    "addressLocality": "Cravinhos",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Cravinhos, SP"
+}
+</script>
+<style>
+  :root {
+    --ground: #EEF0EC;
+    --paper: #F7F8F5;
+    --ink: #161816;
+    --ink-2: #4A4F49;
+    --green: #1F3D2B;
+    --green-2: #2C5A3F;
+    --brass: #A8875A;
+    --rule: #C9CEC6;
+    --max: 1120px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    color: var(--ink);
+    background: var(--ground);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
+
+  /* ---------- cabecalho ---------- */
+  header { padding: 1.5rem 0; }
+  .nav { display: flex; align-items: baseline; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+  .brand { font-size: 1.25rem; font-weight: 500; text-decoration: none; }
+  .brand span { color: var(--green); }
+  nav ul { list-style: none; display: flex; gap: 1.75rem; font-size: 1rem; }
+  nav a { text-decoration: none; color: var(--ink-2); border-bottom: 1px solid transparent; padding-bottom: 2px; }
+  nav a:hover { color: var(--ink); border-color: var(--ink); }
+
+  /* ---------- abertura ---------- */
+  .hero { padding: 5rem 0 4.5rem; border-top: 1px solid var(--rule); }
+  .hero h1 {
+    font-size: clamp(2.5rem, 6.5vw, 5rem);
+    line-height: 1.02;
+    font-weight: 400;
+    letter-spacing: -.015em;
+    max-width: 16ch;
+  }
+  .hero h1 em { font-style: italic; font-weight: 300; color: var(--green); }
+  .hero p { margin-top: 1.75rem; max-width: 46ch; font-size: 1.25rem; color: var(--ink-2); }
+  .cta { margin-top: 2.5rem; display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: .9rem 1.5rem;
+    background: var(--green); color: #fff;
+    text-decoration: none; font-size: 1.05rem; border-radius: 2px;
+  }
+  .btn:hover { background: var(--green-2); }
+  .tel { text-decoration: none; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+  .tel:hover { color: var(--green); }
+
+  /* ---------- secoes ---------- */
+  section { padding: 4.5rem 0; border-top: 1px solid var(--rule); }
+  h2 { font-size: 1.9rem; font-weight: 400; letter-spacing: -.01em; margin-bottom: 2.25rem; }
+
+  .areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  .area h3 { font-size: 1.4rem; font-weight: 500; margin-bottom: .6rem; color: var(--green); }
+  .area p { color: var(--ink-2); }
+  .area ul { margin-top: .9rem; padding-left: 1.1rem; color: var(--ink-2); font-size: 1rem; }
+  .area li { margin-top: .3rem; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; counter-reset: passo; }
+  .step { position: relative; padding-top: 1rem; border-top: 2px solid var(--green); }
+  .step::before {
+    counter-increment: passo; content: counter(passo);
+    position: absolute; top: -1.7rem; left: 0;
+    font-size: 1.05rem; font-style: italic; color: var(--brass);
+  }
+  .step h3 { font-size: 1.25rem; font-weight: 500; margin-bottom: .5rem; }
+  .step p { color: var(--ink-2); }
+
+  .office { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+  .office dl { display: grid; grid-template-columns: auto 1fr; gap: .7rem 1.5rem; }
+  .office dt { color: var(--ink-2); font-style: italic; }
+  .office dd a { text-decoration: none; }
+  .office dd a:hover { color: var(--green); }
+  .map {
+    width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--rule); display: block;
+    background: var(--paper); filter: saturate(.85);
+  }
+  .a-preencher { background: #FFF3C4; padding: 0 .25em; }
+
+  footer { padding: 2.5rem 0 3rem; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: .95rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: var(--ink); }
+
+  /* tablet (641-900px): linhas horizontais, titulo a esquerda e texto a direita */
+  @media (max-width: 900px) {
+    .hero { padding: 3.5rem 0 3rem; }
+    nav ul { flex-wrap: wrap; gap: .4rem 1.25rem; font-size: .95rem; }
+    nav a { white-space: nowrap; }
+
+    .areas, .steps { grid-template-columns: 1fr; gap: 0; }
+    .area {
+      display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.5rem; align-items: start;
+      padding: 1.5rem 0; border-top: 1px solid var(--rule);
+    }
+    .area:last-child { padding-bottom: 0; }
+    .area h3 { margin-bottom: 0; }
+    .area p, .area ul { grid-column: 2; }
+    .area ul { margin-top: .6rem; }
+
+    .step {
+      display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.5rem; align-items: start;
+      padding: 1.5rem 0 1.5rem; border-top: 1px solid var(--rule);
+    }
+    .step:last-child { padding-bottom: 0; }
+    .step::before {
+      position: static; grid-column: 1; grid-row: 1 / span 2;
+      font-size: 1.75rem; line-height: 1;
+    }
+    .step h3, .step p { grid-column: 2; }
+
+    .office { grid-template-columns: 1fr; gap: 2rem; }
+    .map { aspect-ratio: 16 / 9; max-height: 340px; }
+  }
+
+  /* celular (ate 640px): tudo empilhado */
+  @media (max-width: 640px) {
+    .area, .step { grid-template-columns: 1fr; }
+    .area p, .area ul, .step h3, .step p { grid-column: 1; }
+    .area h3 { margin-bottom: .5rem; }
+    .step::before { grid-row: auto; font-size: 1.05rem; margin-bottom: .4rem; }
+    .office dl { grid-template-columns: 1fr; gap: .15rem 0; }
+    .office dt { margin-top: .7rem; }
+    .office dt:first-child { margin-top: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">Yamada <span>&amp;</span> Thomazello</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#areas">Áreas de atuação</a></li>
+        <li><a href="#atendimento">Primeiro atendimento</a></li>
+        <li><a href="#escritorio">Escritório</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <h1>Advocacia civil, empresarial e tributária <em>em Cravinhos.</em></h1>
+      <p>Atendimento direto com os sócios. Você explica o caso; nós dizemos com clareza o que é possível fazer, em quanto tempo e quanto custa.</p>
+      <div class="cta">
+        <a class="btn" href="https://wa.me/5516997920054?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento.">Falar no WhatsApp</a>
+        <a class="tel" href="tel:+5516997920054">(16) 99792-0054</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="areas">
+    <div class="wrap">
+      <h2>Áreas de atuação</h2>
+      <div class="areas">
+        <div class="area">
+          <h3>Civil</h3>
+          <p>Conflitos entre pessoas e entre pessoas e empresas, resolvidos por acordo ou em juízo.</p>
+          <ul>
+            <li>Contratos e cobranças</li>
+            <li>Indenizações e responsabilidade civil</li>
+            <li>Questões imobiliárias e de vizinhança</li>
+          </ul>
+        </div>
+        <div class="area">
+          <h3>Empresarial</h3>
+          <p>Suporte jurídico para quem tem ou está abrindo um negócio na região.</p>
+          <ul>
+            <li>Abertura e regularização de empresas</li>
+            <li>Contratos comerciais e com fornecedores</li>
+            <li>Acordos entre sócios e sucessão da empresa</li>
+          </ul>
+        </div>
+        <div class="area">
+          <h3>Tributário</h3>
+          <p>Redução do que se paga a mais e defesa quando o fisco cobra o que não é devido.</p>
+          <ul>
+            <li>Planejamento tributário</li>
+            <li>Defesa em autuações fiscais</li>
+            <li>Recuperação de tributos pagos indevidamente</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="atendimento">
+    <div class="wrap">
+      <h2>Como funciona o primeiro atendimento</h2>
+      <div class="steps">
+        <div class="step">
+          <h3>Você conta o caso</h3>
+          <p>Por WhatsApp ou pessoalmente, no escritório. Traga o que tiver em mãos: contratos, notificações, mensagens.</p>
+        </div>
+        <div class="step">
+          <h3>Análise inicial</h3>
+          <p>Avaliamos documentos e prazos e dizemos, com franqueza, se há o que fazer e qual o caminho.</p>
+        </div>
+        <div class="step">
+          <h3>Proposta por escrito</h3>
+          <p>Escopo, prazo estimado e honorários definidos antes de qualquer trabalho começar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="escritorio">
+    <div class="wrap">
+      <h2>Escritório</h2>
+      <div class="office">
+        <dl>
+          <dt>Endereço</dt>
+          <dd>Rua Prudente de Moraes, 115 — Cravinhos, SP</dd>
+          <dt>Horário</dt>
+          <dd><span class="a-preencher">Segunda a sexta, 8h às 18h</span></dd>
+          <dt>WhatsApp</dt>
+          <dd><a href="https://wa.me/5516997920054">(16) 99792-0054</a></dd>
+          <dt>E-mail</dt>
+          <dd><span class="a-preencher">contato@yamadathomazello.adv.br</span></dd>
+        </dl>
+        <iframe class="map" title="Localização do escritório no Google Maps"
+          src="https://www.google.com/maps?q=Rua+Prudente+de+Moraes,+115,+Cravinhos,+SP&amp;output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div>Yamada &amp; Thomazello Sociedade de Advogados</div>
+      <div>OAB/SP <span class="a-preencher">n.º da sociedade</span></div>
+    </div>
+    <div><a href="https://wa.me/5516997920054">Falar no WhatsApp</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
